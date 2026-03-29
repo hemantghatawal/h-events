@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+/* ─── Design Tokens ──────────────────────────────────────────────────────────
+   All colors live here. Update these to retheme the entire app.
+   ─────────────────────────────────────────────────────────────────────────── */
+:root {
+  /* Brand */
+  --color-primary:        #38bdf8;   /* sky-400  — accent / active states     */
+  --color-primary-hover:  #0ea5e9;   /* sky-500                               */
+  --color-primary-text:   #0f172a;   /* text on primary bg                    */
+
+  /* Surfaces */
+  --color-background:     #0f172a;   /* slate-900 — page bg                   */
+  --color-surface:        #1e293b;   /* slate-800 — cards, panels             */
+  --color-surface-raised: #273549;   /* slightly lighter card variant         */
+  --color-border:         #334155;   /* slate-700 — borders                   */
+
+  /* Text */
+  --color-text:           #f1f5f9;   /* slate-100 — primary text              */
+  --color-secondary:      #94a3b8;   /* slate-400 — muted / labels            */
+  --color-muted:          #1e293b;   /* same as surface, used for hover rows  */
+
+  /* Semantic */
+  --color-success:        #4ade80;   /* green-400                             */
+  --color-warning:        #fbbf24;   /* amber-400                             */
+  --color-danger:         #f87171;   /* red-400                               */
+
+  /* Legacy aliases so existing var() refs keep working */
+  --color-card:           var(--color-surface);
+}
+
+/* ─── Base ───────────────────────────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ─── Scrollbar ──────────────────────────────────────────────────────────── */
+::-webkit-scrollbar        { width: 6px; height: 6px; }
+::-webkit-scrollbar-track  { background: var(--color-background); }
+::-webkit-scrollbar-thumb  { background: var(--color-border); border-radius: 9999px; }
+::-webkit-scrollbar-thumb:hover { background: var(--color-secondary); }
